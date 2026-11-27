@@ -88,6 +88,7 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |ADCT   |    7.0297025|    1|
 |CNTX   |    6.6917292|    1|
 |PDSB   |    6.6666666|   25|
+|NSCIF  |    6.2488887|    1|
 |BCYC   |    5.3063908|    1|
 |AVXL   |    5.0865053|    2|
 |ANVS   |    4.8350400|    3|
@@ -104,8 +105,8 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |ATRA   |    2.3477157|    1|
 |NVNO   |    2.3368741|    1|
 |CELZ   |    2.2796379|    1|
+|PYNKF  |    2.1671827|    1|
 |DNA    |    2.1570398|    2|
-|PYNKF  |    2.0619196|    1|
 |DARE   |    1.9833334|    2|
 |EVGN   |    1.7682927|    1|
 |FATE   |    1.6749274|    1|
@@ -117,6 +118,7 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |ACXP   |    1.1490396|    1|
 |MCRB   |    1.1404561|    1|
 |BLRX   |    1.1397059|    1|
+|ONPH   |    0.8888888|    1|
 |ACET   |    0.7897370|    2|
 |PHIO   |    0.6250000|    4|
 |INAB   |    0.5945330|    1|
@@ -140,7 +142,11 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |HEPA   |    0.0078947|    2|
 |VINC   |    0.0078508|    1|
 |NCNA   |    0.0064874|    1|
-|PTPI   |    0.0003003|    1|
+|SRNE   |    0.0064516|    1|
+|ARDS   |    0.0042918|    1|
+|AFIB   |    0.0029326|    3|
+|BTTX   |    0.0021505|    1|
+|PTPI   |    0.0002402|    1|
 |NUWE   |    0.0000653|    1|
 |APVO   |    0.0000074|    3|
 |XXII   |    0.0000000|    3|
