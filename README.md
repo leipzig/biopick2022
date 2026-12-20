@@ -146,6 +146,5 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |KALA   |    0.0016639|    2|
 |PTPI   |    0.0002402|    1|
 |NUWE   |    0.0000109|    1|
-|APVO   |    0.0000059|    3|
 |XXII   |    0.0000000|    3|
 ![retvspicks](biopicks.png?raw=true)
